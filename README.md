@@ -7,6 +7,6 @@
 ### Fecha : 05/05/2026
 ### Descripcion:
 
-Cree la clase `MetodoBurbuja` que implementa metodo ordenamiento aascendente, descendente y un metodo para imprimir.
-Con constructor que instancia unaa variable global 
-
+Se realizó un programa en Java donde se implementó el método de ordenamiento por inserción.
+El programa toma un arreglo de números y los ordena (ascendente o descendente) sin usar funciones ya hechas. Durante el proceso, se muestra paso a paso lo que ocurre en cada iteración, indicando las posiciones comparadas (a y b), sus valores y si hubo cambio o no.
+También se imprimen el arreglo en cada paso y al final, junto con el total de comparaciones, cambios e iteraciones.
